@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>IEEE Spectrum</title>
+    <link>https://spectrum.ieee.org/</link>
+    <description>Feed de prueba</description>
+    <item>
+      <title>AI Is Giving Optical Computing Another Shot</title>
+      <link>https://spectrum.ieee.org/optical-computing-ai</link>
+      <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Segunda noticia</title>
+      <link>https://spectrum.ieee.org/segunda</link>
+      <pubDate>Tue, 17 Nov 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sin fecha</title>
+      <link>https://spectrum.ieee.org/sin-fecha</link>
+    </item>
+    <item>
+      <title>Enlace no HTTP</title>
+      <link>ftp://ejemplo.com/archivo</link>
+      <pubDate>Wed, 18 Nov 2026 05:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Fuente Media</title>
+    <link>https://media.example/</link>
+    <description>Feed de prueba</description>
+
+    <item>
+      <title>Con thumbnail</title>
+      <link>https://media.example/thumbnail</link>
+      <pubDate>Wed, 18 Nov 2026 07:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Un resumen <strong>claro</strong> con &amp; entidades.</p><script>ignorar()</script>]]></description>
+      <media:thumbnail url="https://media.example/thumb.jpg"/>
+    </item>
+
+    <item>
+      <title>Con enclosure</title>
+      <link>https://media.example/enclosure</link>
+      <pubDate>Wed, 18 Nov 2026 06:50:00 +0000</pubDate>
+      <description>Sin thumbnail.</description>
+      <enclosure url="https://media.example/portada.jpg" type="image/jpeg" length="1234"/>
+    </item>
+
+    <item>
+      <title>Solo img en el resumen</title>
+      <link>https://media.example/dentro</link>
+      <pubDate>Wed, 18 Nov 2026 06:40:00 +0000</pubDate>
+      <description><![CDATA[<p>Texto <img src="https://media.example/dentro.jpg"/> después.</p>]]></description>
+    </item>
+
+    <item>
+      <title>Imagen no http</title>
+      <link>https://media.example/nohttp</link>
+      <pubDate>Wed, 18 Nov 2026 06:30:00 +0000</pubDate>
+      <description><![CDATA[<img src="javascript:alert(1)"/> texto]]></description>
+    </item>
+
+    <item>
+      <title>Sin resumen</title>
+      <link>https://media.example/sin-resumen</link>
+      <pubDate>Wed, 18 Nov 2026 06:20:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
