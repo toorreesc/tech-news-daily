@@ -7,8 +7,6 @@ from .select import DEFAULT_MAX_ITEMS
 
 DEFAULT_FEEDS = (
     "https://spectrum.ieee.org/feeds/feed.rss",
-    "https://feeds.arstechnica.com/arstechnica/index",
-    "https://www.theverge.com/rss/index.xml",
 )
 DEFAULT_NOTIFIERS = ("telegram",)
 

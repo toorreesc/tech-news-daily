@@ -6,7 +6,7 @@ from tech_news_daily.config import Config, load_environment
 def test_debe_usar_valores_por_defecto():
     config = Config.from_env({})
 
-    assert len(config.feeds) == 3
+    assert config.feeds == ("https://spectrum.ieee.org/feeds/feed.rss",)
     assert config.lookback_hours == 26
     assert config.max_items == 5
     assert config.notifiers == ("telegram",)

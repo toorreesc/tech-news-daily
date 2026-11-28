@@ -22,11 +22,10 @@ para hacerlas todas de una vez.
   - Opción propuesta: guardar la fecha/hora del último envío en un archivo ignorado por Git, o usar `update_id` de Telegram.
   - Criterio de hecho: dos ejecuciones seguidas no duplican noticias en Telegram.
 
-- [ ] **Dar más protagonismo a IEEE Spectrum**
-  - Requisito original: IEEE Spectrum como fuente principal.
-  - Hoy los tres feeds pesan igual y suelen ganar Ars Technica / The Verge.
-  - Opciones: reservar N plazas para IEEE, o agrupar el resumen por fuente con cabeceras.
-  - Criterio de hecho: si IEEE publica, aparece en el resumen con peso visible.
+- [x] **Dar más protagonismo a IEEE Spectrum**
+  - Decisión: la fuente por defecto es solo IEEE Spectrum (`tech_news_daily/config.py`).
+  - Las demás fuentes se pueden volver a activar con `FEEDS=...` en `.env` o en el workflow.
+  - Criterio de hecho: el resumen diario contiene solo noticias de IEEE Spectrum.
 
 - [ ] **Añadir un comando de prueba de envío**
   - Por ejemplo `--send-test`, que envíe un texto fijo sin leer feeds.

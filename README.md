@@ -1,7 +1,7 @@
 # Tech News Daily
 
-Un resumen diario de noticias tecnológicas enviado a Telegram. Fuentes iniciales:
-IEEE Spectrum, Ars Technica y The Verge. Se ejecuta gratis con GitHub Actions.
+Un resumen diario de noticias tecnológicas enviado a Telegram. La fuente por
+defecto es IEEE Spectrum. Se ejecuta gratis con GitHub Actions.
 
 ## Cómo funciona
 
@@ -78,7 +78,7 @@ Imprime los mensajes que se enviarían. Para ver solo los tests:
 | `TELEGRAM_BOT_TOKEN` | — | Token del bot (obligatorio para enviar) |
 | `TELEGRAM_CHAT_ID` | — | Chat o canal destino (obligatorio para enviar) |
 | `NOTIFIERS` | `telegram` | Canales activos, separados por comas |
-| `FEEDS` | los 3 feeds indicados | URLs RSS/Atom separadas por comas |
+| `FEEDS` | solo IEEE Spectrum | URLs RSS/Atom separadas por comas; sirve para añadir más fuentes |
 | `LOOKBACK_HOURS` | `26` | Ventana temporal de noticias |
 | `MAX_ITEMS` | `5` | Máximo de artículos por día |
 
